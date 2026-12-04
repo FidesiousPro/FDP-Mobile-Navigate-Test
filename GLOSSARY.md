@@ -25,6 +25,21 @@ Een NavigatePage met het Overzicht als repeater direct op de pagina, zonder part
 Een NavigatePage met het Overzicht in een subform: een ListPart met repeater.
 _Niet:_ SubPage.
 
+**Scanner-variant** (page 50107, `FDP Navigate Scanner`)
+Kopie van de Repeater-variant met de usercontrol `BarcodeScannerProviderAddIn` (hardwarescanner). Een scan vult het Selectieveld en kiest die order.
+
+**Camera-variant** (page 50108, `FDP Navigate Camera`)
+Kopie van de Repeater-variant met de usercontrol `CameraBarcodeScannerProviderAddIn` (camera van het toestel). Een scan vult het Selectieveld en kiest die order. De camera opent niet vanzelf: de gebruiker start hem met de assist edit-knop naast het Selectieveld.
+
+**Scanner- en Camera-variant (Subform)** (pages 50111 en 50112)
+Kopieën van de Subform-variant met dezelfde usercontrol als de Scanner-variant resp. Camera-variant onder de Repeater-variant.
+
+**Subform Basic 2** (page 50113, `FDP Navigate Subform Basic 2`)
+Kopie van de Subform-variant waarin de stapgroep precies twee kinderen heeft: een groep met het Selectieveld en daarna de ListPart. Zonder extra velden, ook geen verborgen, zodat de telefoon alle rijen toont. Knop 1b. Phone-fix in de Subform-launcher.
+
+**Launcher**
+Een NavigatePage met knoppen die een variant openen: page 50103 (hoofdmenu), 50109 (Repeater: Standard, Scanner, Camera) en 50110 (Subform: Standard, Scanner, Camera).
+
 **Standaardvariant**
 Page 1877 uit de standaard BC, als referentie die dezelfde bug toont. Het is een wizard die BTW-groepen aanmaakt in een nieuwe omgeving.
 

@@ -3,7 +3,7 @@ namespace FidesiousPro.ReproMobile;
 using Microsoft.Finance.VAT.Setup;
 
 /// <summary>
-/// Entry point: three buttons that each open one variant, plus test data.
+/// Entry point: buttons that each open one variant, plus test data.
 /// </summary>
 page 50103 "FDP Repro Launcher"
 {
@@ -32,11 +32,11 @@ page 50103 "FDP Repro Launcher"
                 Caption = '1. Repeater';
                 Image = Navigate;
                 InFooterBar = true;
-                ToolTip = 'Opens the NavigatePage with the orders in a repeater on the page. Use Create test orders first if the test orders do not exist.';
+                ToolTip = 'Opens the launcher with the repeater variants: standard, scanner and camera.';
 
                 trigger OnAction()
                 begin
-                    RunWithTestOrders(Page::"FDP Navigate Repeater");
+                    Page.RunModal(Page::"FDP Repeater Launcher");
                 end;
             }
             action(OpenNavigateSubform)
@@ -44,11 +44,11 @@ page 50103 "FDP Repro Launcher"
                 Caption = '2. Subform';
                 Image = Navigate;
                 InFooterBar = true;
-                ToolTip = 'Opens the NavigatePage with the orders in a subform (ListPart with repeater). Use Create test orders first if the test orders do not exist.';
+                ToolTip = 'Opens the launcher with the subform variants: standard, scanner and camera.';
 
                 trigger OnAction()
                 begin
-                    RunWithTestOrders(Page::"FDP Navigate Subform");
+                    Page.RunModal(Page::"FDP Subform Launcher");
                 end;
             }
             action(OpenNavigateAddin)
