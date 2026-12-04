@@ -26,6 +26,7 @@ page 50100 "FDP Navigate Repeater"
                 field(OrderNo; OrderNo)
                 {
                     Caption = 'Order No.';
+                    ExtendedDatatype = Barcode;
                     ToolTip = 'Type a sales order number to move to that order in the list.';
 
                     trigger OnValidate()
